@@ -23,7 +23,6 @@
 ### Блок-схема
 ![Блок-схема алгоритма](lab_5_schema.png) 
 
-(https://drive.google.com/file/d/1zy24SgGZFjHk37_xeBHUJY9Syussw3wK/view?usp=drive_link)
 
 
 ## 2. Реализация программы
